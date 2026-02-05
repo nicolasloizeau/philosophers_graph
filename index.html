@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Philosophers</title>
+        <link rel="stylesheet" href="/css/graph.css" />
+        <link rel="stylesheet" href="/css/side.css" />
+        <link rel="stylesheet" href="/css/legend.css" />
+    </head>
+    <body>
+        <div class="graph-container">
+            <div id="sigma-container"></div>
+
+            <div id="info-panel" class="info-panel expanded">
+                <div class="panel-toggle" id="panel-toggle">
+                    <span class="toggle-icon">❯</span>
+                </div>
+                <div class="panel-content">
+                    <p>
+                        Edges are computed using FastText embedding distances
+                        between Wikipedia intros. Node size corresponds to the
+                        number of incoming Wikipedia links.
+                    </p>
+
+                    <button type="button" class="collapsible active">
+                        Legend
+                    </button>
+                    <div class="content" style="display: block">
+                        <div id="legend" class="legend-content"></div>
+                    </div>
+                    <div id="paper-data">
+                        <br />
+                        <p>Select a node to see details.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="controls">
+                <!--<div class="input">
+                    <label for="zoom-in">Zoom in</label
+                    ><button id="zoom-in">+</button>
+                </div>
+                <div class="input">
+                    <label for="zoom-out">Zoom out</label
+                    ><button id="zoom-out">-</button>
+                </div>
+                <div class="input">
+                    <label for="zoom-reset">Reset zoom</label
+                    ><button id="zoom-reset">⊙</button>
+                </div>-->
+                <!--<div id="search">
+                    <input
+                        type="search"
+                        id="search-input"
+                        placeholder="search in titles..."
+                    />
+                </div>-->
+                <div class="input">
+                    <input
+                        type="search"
+                        id="search-input"
+                        placeholder="search in titles..."
+                    />
+                    <!--<label for="labels-threshold">Labels threshold</label>-->
+                    <input
+                        id="labels-threshold"
+                        type="range"
+                        min="0"
+                        max="40"
+                        step="0.5"
+                        value="30"
+                    />
+                </div>
+
+                <br /><br />
+                <span class="section-label">Layouts:</span>
+                <!--<br />-->
+                <button type="button" id="fa2" class="btn">
+                    Force Atlas ▶
+                </button>
+                <!--<br />-->
+                <button type="button" id="circlepack" class="btn btn-light">
+                    Clusters
+                </button>
+                <!--<br />-->
+                <button type="button" id="layout_year" class="btn btn-light">
+                    Years
+                </button>
+            </div>
+            <div id="bottom-buttons">
+                <button type="button" id="export" class="btn btn-light">
+                    Export GEXF
+                </button>
+            </div>
+        </div>
+        <!--<script>
+            let gexf_path = "graph.gexf";
+            let legend_path = "legend.json";
+        </script>-->
+        <script src="dist/bundle.js"></script>
+    </body>
+</html>

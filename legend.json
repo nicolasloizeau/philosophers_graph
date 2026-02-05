@@ -1,0 +1,56 @@
+{
+    "1": {
+        "keywords": [
+            "Metaphysics"
+        ],
+        "color": "#1f77b4"
+    },
+    "2": {
+        "keywords": [
+            "Epistemology"
+        ],
+        "color": "#ff7f0e"
+    },
+    "3": {
+        "keywords": [
+            "Logic"
+        ],
+        "color": "#2ca02c"
+    },
+    "4": {
+        "keywords": [
+            "Ethics"
+        ],
+        "color": "#d62728"
+    },
+    "5": {
+        "keywords": [
+            "Political & Social Philosophy"
+        ],
+        "color": "#9467bd"
+    },
+    "6": {
+        "keywords": [
+            "Philosophy of Mind & Language"
+        ],
+        "color": "#8c564b"
+    },
+    "7": {
+        "keywords": [
+            "Philosophy of Science & Mathematics"
+        ],
+        "color": "#e377c2"
+    },
+    "8": {
+        "keywords": [
+            "Aesthetics"
+        ],
+        "color": "#7f7f7f"
+    },
+    "9": {
+        "keywords": [
+            "Philosophy of Religion"
+        ],
+        "color": "#bcbd22"
+    }
+}
